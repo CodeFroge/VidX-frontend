@@ -1,0 +1,20 @@
+export const VIDEO_CATEGORIES = [
+  'All',
+  'Music',
+  'Gaming',
+  'News',
+  'Live',
+  'Movies',
+  'Sports',
+  'Comedy',
+  'Education',
+  'Technology',
+  'Fashion',
+  'Entertainment',
+  'Travel',
+  'Vlogs',
+  'Documentary',
+  'Science & Tech',
+  'Animation',
+  'Podcasts'
+];

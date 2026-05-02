@@ -1,0 +1,519 @@
+/* src/styles/pages/Profile.css */
+.yt-profile-page {
+  width: 100%;
+  font-family: "Roboto", sans-serif;
+}
+
+.yt-profile-banner {
+  height: 180px;
+  background: linear-gradient(to right, #3f51b5, #1a237e);
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+}
+
+.yt-profile-details {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  padding: 1rem;
+  gap: 1rem;
+}
+
+.yt-profile-avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.yt-profile-meta {
+  flex: 1;
+  min-width: 200px;
+  color: #fff;
+  font-size: 16px;
+  line-height: 1.5;
+  margin-left: 1rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.yt-profile-meta h2 {
+  margin: 0 0 0.5rem;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #ffffff;
+  text-transform: capitalize;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+.yt-profile-meta p {
+  margin: 0.35rem 0;
+}
+
+.yt-profile-meta .yt-subscribers {
+  font-weight: 700;
+  color: #ff8a80;
+}
+
+.yt-edit-btn,
+.yt-create-channel-btn {
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #ffffff;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-left: 12px;
+}
+
+.yt-edit-btn {
+  background-color: #3170c2;
+  border: 2px solid #3170c2;
+}
+
+.yt-edit-btn:hover {
+  background: transparent;
+}
+
+.yt-edit-btn.channel-studio-btn {
+  background-color: #2f6298;
+  border: 2px solid #2f6298;
+  margin-left: 12px;
+}
+
+.yt-edit-btn.channel-studio-btn:hover {
+  background: transparent;
+}
+
+.yt-create-channel-btn {
+  background-color: transparent;
+  border: 2px solid #065fd4;
+}
+
+.yt-create-channel-btn:hover {
+  background-color: #065fd4;
+}
+
+.yt-profile-tabs {
+  display: flex;
+  border-bottom: 1px solid #e0e0e0;
+  margin-top: 1rem;
+}
+
+.yt-profile-tabs button {
+  background: none;
+  border: none;
+  padding: 1rem 2rem;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  color: #606060;
+  border-bottom: 3px solid transparent;
+  transition: all 0.2s;
+}
+
+.yt-profile-tabs button.active {
+  color: #111;
+  border-bottom-color: #111;
+}
+
+.yt-profile-content {
+  padding: 1.5rem 0;
+}
+
+.yt-videos-grid,
+.yt-stories-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+  gap: 1rem;
+}
+
+.yt-video-card,
+.yt-story-card {
+  background: #111213;
+  border-radius: 14px;
+  overflow: hidden;
+  /* border: 1px solid #e8e8e8; */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.04);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.yt-video-card:hover,
+.yt-story-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 26px rgba(0, 0, 0, 0.08);
+}
+
+.yt-video-thumb-wrap {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  background: #f3f3f3;
+}
+
+.yt-video-card img,
+.yt-story-card img,
+.yt-video-thumb-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.yt-video-duration {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  background: rgba(0, 0, 0, 0.86);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.yt-video-body {
+  padding: 12px 12px 8px;
+}
+
+.yt-video-card h3,
+.yt-story-card h3 {
+  font-size: 15px;
+  margin: 0;
+  color: #ffffff;
+  line-height: 1.35;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.yt-video-body p,
+.yt-story-card p {
+  font-size: 13px;
+  color: #b8b8b8;
+  margin: 6px 0 0;
+}
+
+.yt-story-card>h3,
+.yt-story-card>p {
+  margin: 10px 12px;
+}
+
+.yt-video-actions,
+.yt-story-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  padding: 0 12px 12px;
+}
+
+.yt-card-btn,
+.yt-story-actions button {
+  border: 1px solid #dedede;
+  background: #fff;
+  color: #0f0f0f;
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.yt-card-btn:hover,
+.yt-story-actions button:hover {
+  background: #f6f6f6;
+}
+
+.yt-card-btn-delete {
+  border-color: #f5c6cb;
+  color: #b42318;
+}
+
+.yt-card-btn-delete:hover {
+  background: #fff1f2;
+}
+
+.yt-about-section {
+  max-width: 620px;
+  margin: 0 auto;
+  padding: 1.5rem;
+  background: #fff;
+  border-radius: 10px;
+  border: 1px solid #ececec;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+.yt-about-section h3 {
+  font-size: 22px;
+  margin-bottom: 0.75rem;
+  color: #000;
+}
+
+.yt-about-section p {
+  font-size: 15px;
+  line-height: 1.5;
+  color: #606060;
+  margin-bottom: 0.75rem;
+}
+
+.yt-modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.yt-modal {
+  background-color: white;
+  padding: 24px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 500px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+  animation: fadeIn 0.25s ease-in-out;
+}
+
+.yt-modal h3 {
+  margin-bottom: 12px;
+  font-size: 20px;
+}
+
+.form-group {
+  margin-bottom: 1rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+.form-group input,
+.form-group textarea,
+.yt-modal input,
+.yt-modal textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+.yt-modal textarea {
+  resize: vertical;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+/* ==================== ENHANCED PROFILE STORY CARD ==================== */
+.enhanced-profile-story-card {
+  display: flex !important;
+  flex-direction: column;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  border: 1px solid #333;
+  position: relative;
+}
+
+.enhanced-profile-story-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 16px 32px rgba(102, 126, 234, 0.2);
+  border-color: #667eea;
+}
+
+.story-image-wrapper {
+  position: relative;
+  aspect-ratio: 9 / 16;
+  background: #0f0f0f;
+  overflow: hidden;
+  border-bottom: 1px solid #333;
+}
+
+.story-image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.enhanced-profile-story-card:hover .story-image-wrapper img {
+  transform: scale(1.05);
+}
+
+.story-premium-badge,
+.story-visibility-badge {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  z-index: 10;
+  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.4);
+}
+
+.story-visibility-badge {
+  background: rgba(0, 0, 0, 0.6);
+  top: 8px;
+  left: auto;
+  right: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.story-info {
+  flex: 1;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.story-info h3 {
+  font-size: 14px;
+  margin: 0;
+  color: #ffffff;
+  font-weight: 700;
+  line-height: 1.3;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.story-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 12px;
+  color: #aaa;
+}
+
+.meta-item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.story-description {
+  font-size: 12px;
+  color: #888;
+  margin: 4px 0 0 0;
+  line-height: 1.3;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.yt-story-actions {
+  display: flex !important;
+  gap: 6px;
+  padding: 8px 12px 12px;
+  border-top: 1px solid #333;
+}
+
+.action-btn {
+  flex: 1;
+  padding: 6px 10px;
+  border: 1px solid #667eea;
+  background: transparent;
+  color: #667eea;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.action-btn:hover {
+  background: #667eea;
+  color: white;
+}
+
+.edit-btn {
+  border-color: #667eea;
+  color: #667eea;
+}
+
+.delete-btn {
+  border-color: #e74c3c;
+  color: #e74c3c;
+}
+
+.delete-btn:hover {
+  background: #e74c3c;
+  border-color: #e74c3c;
+  color: white;
+}
+}
+
+.modal-actions button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 4px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.modal-actions button[type="submit"],
+.modal-actions button:not(.cancel-btn) {
+  background-color: #0d6efd;
+  color: white;
+}
+
+.modal-actions .cancel-btn {
+  background-color: #e0e0e0;
+  color: #333;
+}
+
+.modal-actions button:hover {
+  opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+  .yt-profile-tabs button {
+    padding: 0.9rem 1rem;
+    font-size: 14px;
+  }
+
+  .yt-videos-grid,
+  .yt-stories-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .yt-video-card,
+  .yt-story-card {
+    border-radius: 12px;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}

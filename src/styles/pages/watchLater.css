@@ -1,0 +1,15 @@
+.watch-later {
+  padding: 1rem;
+}
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+@media (max-width: 600px) {
+  .watch-later h2 {
+    font-size: 1.2rem;
+  }
+}

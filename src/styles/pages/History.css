@@ -1,0 +1,151 @@
+/* src/styles/pages/History.css */
+.history-page {
+  padding: 20px 32px;
+  /* background-color: #0f0f0f; */
+  color: #fff;
+  min-height: 100vh;
+}
+
+.history-title {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.history-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  border-bottom: 1px solid #333;
+  padding-bottom: 8px;
+}
+
+.history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.history-item {
+  display: flex;
+  gap: 16px;
+  transition: background 0.2s;
+  border-radius: 8px;
+  padding: 8px;
+}
+
+.history-item:hover {
+  background-color: #1f1f1f;
+}
+
+.history-thumbnail {
+  position: relative;
+  flex-shrink: 0;
+  width: 200px;
+  height: 112px;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.history-thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.duration {
+  position: absolute;
+  bottom: 6px;
+  right: 8px;
+  background-color: rgba(0, 0, 0, 0.75);
+  padding: 2px 6px;
+  font-size: 12px;
+  border-radius: 4px;
+  color: #fff;
+}
+
+.history-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex: 1;
+}
+
+.video-title {
+  font-size: 16px;
+  font-weight: 500;
+  color: #f1f1f1;
+  margin-bottom: 6px;
+  text-decoration: none;
+}
+
+.video-title:hover {
+  color: #3ea6ff;
+}
+
+.channel-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.channel-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.channel-meta {
+  display: flex;
+  flex-direction: column;
+}
+
+.channel-name {
+  font-size: 14px;
+  color: #ccc;
+}
+
+.video-views {
+  font-size: 12px;
+  color: #888;
+}
+
+.history-item-footer {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.watched-at {
+  font-size: 12px;
+  color: #888;
+}
+
+.history-action-btn {
+  border: 1px solid #3f3f3f;
+  border-radius: 18px;
+  background: #1f1f1f;
+  color: #fff;
+  font-size: 13px;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+.history-action-btn:hover {
+  background: #2a2a2a;
+}
+
+.history-action-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.history-action-btn.small {
+  padding: 4px 10px;
+}
+
+.history-error {
+  color: #ff7d7d;
+}

@@ -1,0 +1,74 @@
+.yt-comment {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.yt-comment-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.yt-comment-content {
+  flex: 1;
+}
+
+.yt-comment-meta {
+  font-weight: 500;
+  font-size: 0.95rem;
+  margin-bottom: 0.2rem;
+  display: flex;
+  gap: 0.5rem;
+  color: #606060;
+}
+
+.yt-comment-text {
+  font-size: 1rem;
+  margin-bottom: 0.4rem;
+}
+
+.yt-comment-edit textarea {
+  width: 100%;
+  resize: none;
+  padding: 0.5rem;
+  font-size: 1rem;
+}
+
+.yt-comment-edit-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.4rem;
+}
+
+.yt-btn {
+  padding: 4px 12px;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.yt-comment-buttons {
+  display: flex;
+  gap: 0.8rem;
+  align-items: center;
+}
+
+.yt-action-btn {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: #606060;
+  font-size: 0.95rem;
+}
+
+.yt-action-btn.active {
+  color: #0f0f0f;
+}
+
+.yt-action-btn:hover {
+  color: #000;
+}

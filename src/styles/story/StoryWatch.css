@@ -1,0 +1,229 @@
+/* src/styles/story/StoryWatch.css */
+.story-watch-page {
+  padding: 1rem;
+  /* background-color: #fff8f0; */
+  font-family: "Segoe UI", sans-serif;
+  min-height: 100vh;
+}
+
+.story-watch-container {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.story-left {
+  flex: 2;
+  min-width: 300px;
+}
+
+.story-image {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.story-title {
+  font-size: 1.8rem;
+  margin-top: 1rem;
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 25px;
+  padding: 0px 18px 18px;
+}
+
+.story-author {
+  display: flex;
+  align-items: center;
+  margin-top: 1rem;
+  gap: 1rem;
+  /* border-bottom: 1px solid #e0e0e0; */
+  padding-bottom: 1rem;
+  margin-bottom: 1.6rem;
+}
+
+.author-avatar {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.author-info {
+  flex: 1;
+}
+
+.author-name {
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #fff;
+}
+
+.author-meta {
+  font-size: 0.85rem;
+  color: rgb(159, 159, 159);
+}
+
+.subscribe-btn {
+  background-color: #00b3ff;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  cursor: pointer;
+}
+.subscribe-btn:hover {
+  background-color: #006894;
+}
+.story-actions {
+  display: flex;
+  gap: 0.75rem;
+  margin: 1rem 0;
+  flex-wrap: wrap;
+  border: 1.2px solid #e0e0e0;
+  padding: 5px 10px;
+  background: #232323;
+  border-radius: 35px;
+}
+
+.story-actions button {
+  background-color: transparent;
+  border: none;
+  padding: 0.4rem 1.8rem;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  transition: background-color 0.3s;
+  color: #ffffff;
+}
+
+.story-actions button.active,
+.story-actions button:hover {
+  background-color: #00b3ff;
+  border: none;
+}
+
+.story-content {
+  margin-top: 1rem;
+  background: #151515;
+  padding: 1rem;
+  border-radius: 12px;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  white-space: pre-wrap;
+  color: #fff;
+}
+
+.story-right {
+  flex: 1;
+  min-width: 280px;
+  max-width: 400px;
+  background-color: #fff3e6;
+  padding: 1rem;
+  border-radius: 12px;
+  height: fit-content;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+
+.related-heading {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.related-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.related-item {
+  display: flex;
+  gap: 0.75rem;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.related-item:hover {
+  transform: scale(1.02);
+}
+
+.related-item img {
+  width: 100px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.related-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.related-title {
+  font-weight: bold;
+  font-size: 0.95rem;
+  color: #000;
+}
+
+.related-author,
+.related-date {
+  font-size: 0.8rem;
+  color: #555;
+}
+
+.share-link {
+  width: 100%;
+  padding: 0.5rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-bottom: 1rem;
+}
+
+.share-icons i {
+  font-size: 1.5rem;
+  margin-right: 1rem;
+  cursor: pointer;
+  color: #333;
+}
+
+.more-btn {
+  background: #f5f5f5;
+  border: none;
+  padding: 0.6rem 1rem;
+  margin-bottom: 0.5rem;
+  width: 100%;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 768px) {
+  .story-watch-container {
+    flex-direction: column;
+  }
+  .story-actions {
+    justify-content: center;
+  }
+  .story-title {
+    text-align: center;
+  }
+  .story-right {
+    width: 100%;
+  }
+  .related-item img {
+    width: 90px;
+    height: 60px;
+  }
+}

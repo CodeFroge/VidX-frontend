@@ -1,0 +1,573 @@
+/* ==================== YOUTUBE-STYLE VIDEO CARD ==================== */
+.video-card {
+  width: 100%;
+  display: flex;
+  background: transparent;
+  flex-direction: column;
+  text-decoration: none;
+  color: inherit;
+  border-radius: 12px;
+  overflow: visible;
+  transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+  cursor: pointer;
+  position: relative;
+}
+
+.video-card.compact {
+  flex-direction: row;
+  gap: 12px;
+}
+
+.video-card:hover {
+  transform: translateY(-8px);
+}
+
+/* ==================== THUMBNAIL WRAPPER ==================== */
+.thumbnail-wrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16/9;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #1a1a1a;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+.video-card:hover .thumbnail-wrapper {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+  border: 1px solid rgba(255, 193, 7, 0.3);
+}
+
+.thumbnail {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.video-card:hover .thumbnail {
+  transform: scale(1.05);
+}
+
+/* ==================== VIDEO CARD BADGES ==================== */
+.duration {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  background: rgba(0, 0, 0, 0.85);
+  color: #fff;
+  font-size: 12px;
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-weight: 600;
+  z-index: 10;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: linear-gradient(135deg, #e91e63 0%, #c2185b 100%);
+  color: #fff;
+  font-size: 11px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-weight: 700;
+  z-index: 10;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  box-shadow: 0 2px 8px rgba(233, 30, 99, 0.4);
+}
+
+.premium-story-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: linear-gradient(135deg, #2f6298 0%, #1a3a52 100%);
+  color: #ffc107;
+  font-size: 12px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-weight: 700;
+  z-index: 10;
+  white-space: nowrap;
+  box-shadow: 0 2px 8px rgba(47, 98, 152, 0.4);
+}
+
+.price-badge {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  background: linear-gradient(135deg, #d4af37 0%, #f0e68c 100%);
+  color: #262626;
+  font-size: 13px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-weight: 800;
+  z-index: 10;
+  white-space: nowrap;
+  box-shadow: 0 2px 8px rgba(212, 175, 55, 0.4);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+/* ==================== VIDEO CARD INFO ==================== */
+.video-card-info {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+  padding: 0;
+  align-items: flex-start;
+}
+
+.channel-avatar {
+  width: 36px;
+  height: 36px;
+  min-width: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  border: 2px solid rgba(255, 193, 7, 0.3);
+  transition: all 0.3s ease;
+}
+
+.video-card:hover .channel-avatar {
+  border-color: #ffc107;
+  box-shadow: 0 0 12px rgba(255, 193, 7, 0.3);
+}
+
+.text-info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.title {
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0;
+  line-height: 1.4;
+  color: #fff;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  word-break: break-word;
+  transition: color 0.2s ease;
+}
+
+.video-card:hover .title {
+  color: #ffc107;
+}
+
+.channel-name {
+  font-size: 13px;
+  color: #aaa;
+  margin: 0;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.video-card:hover .channel-name {
+  color: #ffc107;
+}
+
+.category-tag {
+  font-size: 12px;
+  color: #999;
+  margin: 0;
+  font-weight: 500;
+  opacity: 0.8;
+}
+
+.meta {
+  font-size: 12px;
+  color: #888;
+  margin: 0;
+  font-weight: 500;
+}
+
+.channel-name {
+  font-size: 12px;
+  color: #aaa;
+  margin-top: 4px;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.meta {
+  font-size: 12px;
+  color: #888;
+  margin-top: 2px;
+}
+
+/* Compact card for related videos sidebar (YouTube-like) */
+.video-card.compact {
+  width: 100%;
+  background: transparent;
+  border-radius: 8px;
+  overflow: hidden;
+  flex-direction: row;
+  gap: 10px;
+  padding: 0;
+  margin-bottom: 8px;
+}
+
+.video-card.compact:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.video-card.compact .thumbnail-wrapper {
+  width: 168px;
+  min-width: 168px;
+  aspect-ratio: 16/9;
+  border-radius: 8px;
+}
+
+.video-card.compact .video-card-info {
+  margin-top: 0;
+  padding: 0;
+  min-width: 0;
+  gap: 0;
+}
+
+.video-card.compact .channel-avatar {
+  display: none;
+}
+
+.video-card.compact .text-info {
+  min-width: 0;
+  justify-content: center;
+  padding: 4px 0;
+}
+
+.video-card.compact .title {
+  font-size: 13px;
+  line-height: 1.3;
+  -webkit-line-clamp: 2;
+  color: #f1f1f1;
+}
+
+.video-card.compact .channel-name,
+.video-card.compact .meta {
+  font-size: 11px;
+  color: #aaa;
+  margin: 0;
+}
+
+.video-card.compact .channel-name {
+  margin-top: 2px;
+}
+
+.video-card.compact .meta {
+  margin-top: 2px;
+}
+
+/* ========== RESPONSIVE STYLES ========== */
+
+/* Desktop Large (1400px+) - 4 columns */
+@media (min-width: 1400px) {
+  .video-card {
+    background: transparent;
+  }
+}
+
+/* Desktop (1024px - 1399px) - 3 columns */
+@media (max-width: 1399px) and (min-width: 1024px) {
+  .video-card {
+    background: transparent;
+  }
+}
+
+/* Tablet Landscape (768px - 1023px) - 2-3 columns */
+@media (max-width: 1023px) and (min-width: 768px) {
+  .video-card {
+    background: transparent;
+  }
+
+  .title {
+    font-size: 13px;
+  }
+
+  .channel-name,
+  .meta {
+    font-size: 11px;
+  }
+}
+
+/* Tablet Portrait (481px - 767px) - 2 columns */
+@media (max-width: 767px) and (min-width: 481px) {
+  .video-card {
+    width: 100%;
+    flex-direction: column;
+    background: transparent;
+  }
+
+  .thumbnail-wrapper {
+    aspect-ratio: 16/9;
+    border-radius: 8px;
+  }
+
+  .video-card-info {
+    padding: 0;
+  }
+
+  .title {
+    font-size: 13px;
+    line-height: 1.3;
+  }
+
+  .channel-name,
+  .meta {
+    font-size: 11px;
+  }
+}
+
+/* Mobile (up to 480px) - 1 column, compact layout */
+@media (max-width: 480px) {
+  .video-card {
+    flex-direction: row;
+    gap: 10px;
+    background: transparent;
+    padding: 0;
+    margin-bottom: 8px;
+  }
+
+  .video-card:hover {
+    background: rgba(255, 255, 255, 0.05);
+  }
+
+  .thumbnail-wrapper {
+    width: 120px;
+    min-width: 120px;
+    aspect-ratio: 16/9;
+    border-radius: 6px;
+  }
+
+  .video-card-info {
+    margin-top: 0;
+    padding: 0;
+    gap: 8px;
+  }
+
+  .channel-avatar {
+    display: none;
+  }
+
+  .text-info {
+    justify-content: center;
+    padding: 4px 0;
+  }
+
+  .title {
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.3;
+    -webkit-line-clamp: 2;
+  }
+
+  .channel-name {
+    font-size: 11px;
+    color: #888;
+    margin-top: 2px;
+    display: none;
+  }
+
+  .meta {
+    font-size: 10px;
+    color: #777;
+    margin-top: 2px;
+    -webkit-line-clamp: 1;
+  }
+
+  .duration {
+    font-size: 10px;
+    padding: 2px 4px;
+    bottom: 4px;
+    right: 4px;
+    z-index: 10;
+    white-space: nowrap;
+  }
+}
+
+/* ========== THREE DOTS MENU STYLES ========== */
+
+.video-menu-container {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 20;
+}
+
+.video-menu-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background: rgba(0, 0, 0, 0.7);
+  border: none;
+  border-radius: 50%;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+  padding: 0;
+  opacity: 0;
+}
+
+.thumbnail-wrapper:hover .video-menu-btn {
+  opacity: 1;
+}
+
+.video-menu-btn:hover {
+  background: rgba(0, 0, 0, 0.9);
+  transform: scale(1.1);
+}
+
+.video-menu-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.video-menu-btn svg {
+  width: 20px;
+  height: 20px;
+}
+
+.video-menu-dropdown {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  margin-top: 8px;
+  background: #282828;
+  border: 1px solid #404040;
+  border-radius: 8px;
+  min-width: 200px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+/* ==================== ENHANCED STORY CARD ==================== */
+.enhanced-story-card {
+  position: relative;
+}
+
+.premium-story-badge {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 4px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  z-index: 15;
+  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.4);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.price-badge {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: linear-gradient(135deg, #d4af37 0%, #f0e68c 100%);
+  color: #262626;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 800;
+  z-index: 15;
+  box-shadow: 0 2px 8px rgba(212, 175, 55, 0.4);
+}
+
+.category-tag {
+  font-size: 11px;
+  color: #888;
+  background: rgba(102, 126, 234, 0.1);
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 4px;
+  margin-top: 2px;
+  width: fit-content;
+  font-weight: 600;
+  color: #667eea;
+}
+
+.video-menu-dropdown {
+  z-index: 1000;
+  overflow: hidden;
+  animation: slideDown 0.15s ease-out;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 12px 16px;
+  background: none;
+  border: none;
+  color: #fff;
+  text-align: left;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.15s ease;
+}
+
+.menu-item:hover {
+  background-color: #404040;
+}
+
+.menu-item:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.menu-item svg {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+.menu-divider {
+  margin: 4px 0;
+  border: none;
+  border-top: 1px solid #404040;
+}
+
+.menu-item.delete-item {
+  color: #ff6b6b;
+}
+
+.menu-item.delete-item:hover {
+  background-color: rgba(255, 107, 107, 0.1);
+}

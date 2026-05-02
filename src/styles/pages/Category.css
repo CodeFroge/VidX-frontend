@@ -1,0 +1,21 @@
+@import "./Home.css"; /* Reuse styles from Home */
+
+.category-container {
+  padding: 1rem;
+  padding-top: 10px;
+  background-color: #262626;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.category-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 1rem;
+}
+
+.category-highlight {
+  color: #3ea6ff;
+  font-weight: bold;
+}

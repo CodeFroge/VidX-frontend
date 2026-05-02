@@ -1,0 +1,94 @@
+.trending-container {
+  padding: 2rem 3%;
+  background-color: #262626;
+  min-height: 100vh;
+}
+
+.trending-header {
+  text-align: left;
+  margin-bottom: 1.5rem;
+  color: #ffffff;
+}
+
+.trending-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.trending-subtitle {
+  font-size: 1rem;
+  color: #ffffff;
+}
+
+.trending-filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  gap: 1rem;
+}
+
+.filter-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.filter-label {
+  font-weight: 600;
+  color: #dadada;
+  margin-right: 0.5rem;
+}
+
+.filter-btn {
+  padding: 6px 12px;
+  border: 1px solid #3f3f3f;
+  background: #3f3f3f;
+  color: #ffffff;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.2s ease;
+}
+
+.filter-btn.active {
+  background-color: #1a1919;
+  color: #fff;
+  border-color: #000000;
+}
+
+.filter-btn:hover {
+  background-color: #171717;
+  color: white;
+}
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+  gap: 2rem;
+}
+
+.trending-video-item {
+  position: relative;
+}
+
+.rank-badge {
+  position: absolute;
+  top: -12px;
+  left: -8px;
+  background: #585acb;
+  color: #fff;
+  padding: 4px 8px;
+  font-weight: bold;
+  font-size: 0.85rem;
+  border-radius: 4px;
+  z-index: 2;
+}
+
+.no-videos {
+  text-align: center;
+  padding: 2rem 0;
+}

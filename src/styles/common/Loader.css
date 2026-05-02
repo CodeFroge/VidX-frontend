@@ -1,0 +1,48 @@
+/* loader.css */
+
+/* Container to center the loader */
+.loader-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 200px;
+  width: 100%;
+}
+
+/* Spinner animation */
+.spinner-border {
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 0.25em solid #e0e0e0;
+  border-top: 0.25em solid #cc0000; /* YouTube Red */
+  border-radius: 50%;
+  animation: spin 0.75s linear infinite;
+}
+
+/* Accessibility */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Spinner animation keyframes */
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Responsive behavior */
+@media (max-width: 576px) {
+  .spinner-border {
+    width: 2rem;
+    height: 2rem;
+  }
+}

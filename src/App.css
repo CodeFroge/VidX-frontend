@@ -1,0 +1,47 @@
+/* src/App.css */
+
+.app-root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: #262626;
+}
+
+.app-body {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+  position: relative;
+  
+}
+
+/* Default main content with sidebar open */
+.app-content {
+  flex: 1;
+  padding: 1rem;
+  overflow-y: auto;
+  margin-left: 0; /* Remove default left margin */
+  margin-top: 56px; /* navbar height */
+  transition: margin-left 0.3s ease;
+}
+
+/* When sidebar is open, add margin-left */
+.sidebar:not(.open) ~ .app-content {
+  margin-left: 0;
+}
+.sidebar.open ~ .app-content {
+  margin-left: 220px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .app-body {
+    flex-direction: column;
+  }
+
+  .app-content {
+    margin-left: 0 !important;
+    margin-top: 56px;
+    padding: 0.5rem;
+  }
+}

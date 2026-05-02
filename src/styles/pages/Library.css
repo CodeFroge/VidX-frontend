@@ -1,0 +1,167 @@
+.library-container {
+  background-color: #262626;
+  color: #fff;
+  min-height: 100vh;
+  padding: 1rem 2rem;
+}
+
+.section-title {
+  font-size: 1.75rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 2px solid #303030;
+  padding-bottom: 0.5rem;
+}
+
+.library-section {
+  margin-bottom: 2rem;
+}
+
+.library-section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.library-section h5 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid #333;
+  padding-bottom: 0.5rem;
+}
+
+.library-view-all {
+  color: #3ea6ff;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.library-view-all:hover {
+  text-decoration: underline;
+}
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.video-card {
+  background-color: #3f3f3f;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.video-card:hover {
+  transform: scale(1.02);
+}
+
+.thumbnail-container {
+  position: relative;
+}
+
+.thumbnail {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.time-badge {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  background-color: rgba(0, 0, 0, 0.85);
+  color: #fff;
+  font-size: 0.75rem;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.video-details {
+  padding: 0.5rem 0.75rem 0.75rem;
+}
+
+.video-title {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #fff;
+  text-decoration: none;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.video-title:hover {
+  color: #3ea6ff;
+}
+
+.video-channel {
+  font-size: 0.85rem;
+  color: #aaa;
+  margin-top: 4px;
+}
+
+.empty-state {
+  font-size: 0.9rem;
+  color: #999;
+  padding-left: 0.5rem;
+}
+
+.library-error {
+  color: #ff7d7d;
+  margin-bottom: 1rem;
+}
+
+.library-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.library-stat-card {
+  display: block;
+  background: #1f1f1f;
+  border: 1px solid #333;
+  border-radius: 10px;
+  padding: 1rem;
+  color: #fff;
+  text-decoration: none;
+}
+
+.library-stat-card:hover {
+  border-color: #3ea6ff;
+}
+
+.library-stat-label {
+  margin: 0;
+  color: #aaa;
+  font-size: 0.9rem;
+}
+
+.library-stat-value {
+  margin: 0.25rem 0 0;
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.library-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.library-link-pill {
+  border: 1px solid #3f3f3f;
+  background: #1f1f1f;
+  color: #fff;
+  text-decoration: none;
+  padding: 0.5rem 0.9rem;
+  border-radius: 18px;
+  font-size: 0.9rem;
+}
+
+.library-link-pill:hover {
+  background: #2a2a2a;
+}
